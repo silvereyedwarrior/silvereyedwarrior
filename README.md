@@ -9,8 +9,7 @@ $\textsf{\color{#e02b5e}୨୧ eng pref}$ $\textsf{\color{#c9bdb7}ruby rose irl}
   <div align="center">
 <details>
   <summary>$\textsf{\color{#e02b5e}𑣲}$</summary>
-  
-$\textsf{\color{#39963b}penny}$ , $\textsf{\color{#6096c4}kate}$ , $\textsf{\color{#32AD23}laz}$ , $\textsf{\color{#e0eb9b}mack}$ , $\textsf{\color{#f294c8}elise}$ , $\textsf{\color{#624185}gigi}$
+  $\textsf{\color{#6096c4}kate}$ , $\textsf{\color{#32AD23}laz}$ , $\textsf{\color{#e0eb9b}mack}$ , $\textsf{\color{#f294c8}elise}$ , $\textsf{\color{#624185}gigi}$
 
 </details>
 <div align="center" >
@@ -21,5 +20,3 @@ $\textsf{\color{#39963b}penny}$ , $\textsf{\color{#6096c4}kate}$ , $\textsf{\col
 <p align="center" >
 <img src="https://github.com/user-attachments/assets/3100d48a-f8e4-4b6c-a906-7a1b47f7263c" width="252.25" height="177.375" >
   </p>
-<p align="center" >
-  me and penny for reals
