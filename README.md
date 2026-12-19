@@ -15,7 +15,7 @@ $\textsf{\color{#e02b5e}୨୧ eng pref}$ $\textsf{\color{#c9bdb7}ruby rose irl}
 <div align="center" >
 <details>
 <summary>$\textsf{\color{#e6935c}✉︎}$</summary>
-  $\textsf{\color{#c9bdb7}Se-Ti 8w7}$ $\textsf{\color{#e02b5e}So/Sp 872 "The Free Spirit" LSE}$ $\textsf{\color{#3b3432}VLEF Sanguine[Dominant]}$ $\textsf{\color{#e6935c}s[L]eU/I/}$
+  $\textsf{\color{#c9bdb7}Se-Ti 8w7}$ $\textsf{\color{#e02b5e}So/Sp 872 "The Free Spirit" LSE}$ $\textsf{\color{#3b3432}VFLE Sanguine[Dominant]}$ $\textsf{\color{#e6935c}s[L]eU/I/}$
 </details>
 <p align="center" >
 <img src="https://github.com/user-attachments/assets/3100d48a-f8e4-4b6c-a906-7a1b47f7263c" width="252.25" height="177.375" >
