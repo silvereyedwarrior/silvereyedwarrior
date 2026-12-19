@@ -8,7 +8,7 @@
 <p align="center">
   <strong>$\textrm{\color{#3d3d3d}REUBEN}$   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>$\textrm{\color{#f5f2f2}NIKTO}$ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; $\textrm{\color{#3d3d3d}HUNTER}$</strong><br>
 <p align="left">
-  <strong>$\small\textsf{\color{#f5f2f2}⠀⠀⠀⠀⠀⠀17⠀⠀⠀bodily⠀\color{#3d3d3d}♱⠀⠀\color{#f5f2f2}he⠀⠀ -⠀⠀him\color{#3d3d3d}⠀⠀⠀butch}$<strong>
+  <strong>$\small\textsf{\color{#f5f2f2}⠀⠀⠀⠀⠀⠀17⠀⠀⠀bodily⠀\color{#3d3d3d}♱⠀⠀\color{#f5f2f2}he⠀⠀ -⠀⠀him\color{#3d3d3d}⠀butch}$<strong>
   </p>
 <p align="right">
   <strong>$\small\textsf{\color{#f5f2f2}⠀⠀⠀⠀⠀⠀⠀𑣲⠀⠀\color{#3d3d3d}amy hughes⠀⠀,⠀\color{#f5f2f2}vanessa afton⠀⠀,⠀\color{#3d3d3d}guinevere beck⠀⠀⠀}$<strong>
