@@ -13,9 +13,6 @@
 <p align="right">
   <strong>$\small\textsf{\color{#f5f2f2}⠀⠀⠀⠀⠀⠀⠀𑣲⠀⠀\color{#3d3d3d}amy hughes⠀⠀,⠀\color{#f5f2f2}vanessa shelly⠀⠀,⠀\color{#3d3d3d}guinevere beck⠀⠀⠀}$<strong>
 <p align="center">
-  <strong><a href="https://pronouns.cc/@rubyrose">$\textrm{\color{#3d3d3d}PRNS.CC}$</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://sprout.spot/canvas/6b28ce6b7641f0ff8e9d5f7e">$\textrm{\color{#3d3d3d}SPROUT}$</a></strong><br>
-</p>
-<p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=hbv4kmyea3np6m6bvyacxfgvc&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=141414&bar_color_cover=false">
   </a>
